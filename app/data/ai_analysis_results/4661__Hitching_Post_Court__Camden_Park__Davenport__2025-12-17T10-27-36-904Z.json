@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "address": "4661, Hitching Post Court, Camden Park, Davenport, Scott County, Iowa, 52806, United States",
+  "analysis": {
+    "overallScore": 10,
+    "overallLevel": "Excellent",
+    "summary": "This property benefits from outstanding infrastructure, with 8 railway lines, 81 rivers/streams, and 15 lakes/ponds within a 5km radius, providing exceptional transportation access and natural amenities. There are no mining claims, mineral extraction sites, or oil/gas leases nearby, minimizing industrial risks. The combination of strong connectivity and abundant natural features makes this location highly desirable.",
+    "infrastructureScore": 10,
+    "infrastructureLevel": "Excellent",
+    "infrastructureDescription": "The property is exceptionally well-served by infrastructure, featuring 8 railway lines that enhance transportation and logistics potential. The presence of 81 rivers/streams and 15 lakes/ponds within close proximity adds significant scenic and recreational value, supporting both residential and mixed-use development. Importantly, there are zero mining claims, mineral materials extraction sites, or oil/gas leases within 5km, indicating a low risk of industrial disturbance. There are also no tribal or BIA trust land restrictions affecting the property.",
+    "recommendations": [
+      "Leverage the strong railway connectivity and abundant water features to maximize property value for residential or mixed-use development.",
+      "No industrial or extraction operations are present, so no mitigation is required for such risks.",
+      "Consider conducting a site-specific environmental assessment to confirm flood risk given the high number of nearby water features.",
+      "Proceed with standard due diligence and property inspection to ensure all infrastructure and environmental factors align with investment goals."
+    ],
+    "keyFindings": [
+      "8 railway lines within 5km, providing excellent transportation access",
+      "81 rivers/streams detected within 5km, offering scenic and recreational benefits",
+      "15 lakes/ponds detected within 5km, enhancing waterfront and leisure value",
+      "No mining claims, mineral materials extraction sites, or oil/gas leases detected within 5km",
+      "No nearby tribal lands or BIA trust/restricted lands"
+    ]
+  },
+  "metadata": {
+    "generatedAt": "2025-12-17T10:27:36.903Z",
+    "dataSourcesUsed": {
+      "infrastructure": true
+    }
+  }
+}

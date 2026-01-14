@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "address": "4661, Hitching Post Court, Camden Park, Davenport, Scott County, Iowa, 52806, United States",
+  "analysis": {
+    "overallScore": 5,
+    "overallLevel": "Excellent",
+    "summary": "This property benefits from outstanding infrastructure, with 8 railway lines, 81 rivers/streams, and 15 lakes/ponds within a 5km radius, offering exceptional transportation access and abundant natural amenities. There are no mining claims, mineral extraction sites, or oil/gas leases nearby, minimizing industrial risks and enhancing property desirability. The absence of tribal or BIA trust land restrictions further supports a favorable investment profile.",
+    "infrastructureScore": 5,
+    "infrastructureLevel": "Excellent",
+    "infrastructureDescription": "The property is exceptionally well-served by infrastructure, featuring 8 railway lines that provide strong connectivity and logistics advantages. The presence of 81 rivers/streams and 15 lakes/ponds within 5km adds significant scenic and recreational value, supporting both residential and mixed-use potential. Importantly, there are zero mining claims, mineral materials extraction sites, or oil/gas leases in the vicinity, indicating minimal industrial disruption or environmental risk. No tribal or BIA trust land restrictions are present, ensuring clear property rights and development flexibility.",
+    "recommendations": [
+      "Leverage the strong railway access and abundant water features to maximize property value for residential, recreational, or mixed-use development.",
+      "No industrial or extraction operations are present; continue to monitor for any future changes in land use or industrial activity.",
+      "Consider conducting a site-specific environmental assessment to confirm the absence of flood or water-related risks given the high number of nearby water features.",
+      "Proceed with standard due diligence and property inspection to validate infrastructure conditions and confirm suitability for intended use."
+    ],
+    "keyFindings": [
+      "8 railway lines within 5km, providing excellent transportation and connectivity",
+      "81 rivers/streams detected within 5km, offering scenic and recreational opportunities",
+      "15 lakes/ponds detected within 5km, enhancing waterfront and leisure value",
+      "No mining claims, mineral materials extraction sites, or oil/gas leases detected within 5km",
+      "No nearby tribal lands or BIA trust/restricted lands"
+    ]
+  },
+  "metadata": {
+    "generatedAt": "2025-12-17T10:15:49.127Z",
+    "dataSourcesUsed": {
+      "infrastructure": true
+    }
+  }
+}

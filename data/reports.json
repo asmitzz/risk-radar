@@ -1,0 +1,267 @@
+[
+  {
+    "id": "1765967539640-dekcm5vkz",
+    "county": "San Francisco",
+    "timestamp": "2025-12-17T10:32:19.640Z",
+    "riskScore": 50
+  },
+  {
+    "id": "1765967268095-3xjs0a65q",
+    "county": "San Francisco",
+    "timestamp": "2025-12-17T10:27:48.095Z",
+    "riskScore": 50
+  },
+  {
+    "id": "1765967268089-04xt0s1qs",
+    "county": "San Francisco",
+    "timestamp": "2025-12-17T10:27:48.090Z",
+    "riskScore": 50
+  },
+  {
+    "id": "1765906113284-ymtier2lf",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T17:28:33.285Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 70
+  },
+  {
+    "id": "1765905837719-emnut08ya",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T17:23:57.719Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 70
+  },
+  {
+    "id": "1765905081591-vxocfeg61",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T17:11:21.592Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 70
+  },
+  {
+    "id": "1765904456506-miwm3k9f1",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T17:00:56.506Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 70
+  },
+  {
+    "id": "1765904446394-hqk27k5m3",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T17:00:46.394Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 70
+  },
+  {
+    "id": "1765904410572-08exjj4j7",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T17:00:10.572Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 70
+  },
+  {
+    "id": "1765903947487-txr2i8n1j",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:52:27.488Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765902881301-sg6g16qwj",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:34:41.301Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765902770246-wo0dbv3xx",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:32:50.246Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765902705678-x9t59nq29",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:31:45.679Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765902512487-bmqgh1iv4",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:28:32.487Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765902237516-5smapmdr4",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:23:57.516Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765902227004-i16otjiqd",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:23:47.004Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765902215024-hivk54yf9",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:23:35.024Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765901989545-koi9wm1bp",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:19:49.545Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765901943557-im7pmvcn4",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:19:03.557Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765901930885-opcz3axa5",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:18:50.885Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765901787786-z4t0qj6l5",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:16:27.787Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765901738918-403lac754",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:15:38.918Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765901708197-odmxexv5e",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:15:08.197Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765901441621-mgym2empm",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:10:41.621Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765901341881-419m7hkn5",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:09:01.881Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765901173502-schggh81s",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T16:06:13.502Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 45
+  },
+  {
+    "id": "1765900548333-vpf0ri9nm",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T15:55:48.333Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 40
+  },
+  {
+    "id": "1765900458295-rqe1wivfx",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T15:54:18.295Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 40
+  },
+  {
+    "id": "1765881711627-wbqhyeijz",
+    "county": "San Francisco",
+    "timestamp": "2025-12-16T10:41:51.627Z",
+    "riskScore": 20
+  },
+  {
+    "id": "1765880978757-yexk3y0mq",
+    "county": "San Francisco",
+    "timestamp": "2025-12-16T10:29:38.757Z",
+    "address": "1 Market Street, San Francisco, CA 94105",
+    "riskScore": 20
+  },
+  {
+    "id": "1765880730024-i3uwa33ga",
+    "county": "San Francisco",
+    "timestamp": "2025-12-16T10:25:30.024Z",
+    "riskScore": 20
+  },
+  {
+    "id": "1765880713342-u6lxy0a58",
+    "county": "San Diego",
+    "timestamp": "2025-12-16T10:25:13.342Z",
+    "address": "1549 El Prado, San Diego, CA 92101",
+    "riskScore": 30
+  },
+  {
+    "id": "1765879620671-78qwvnhey",
+    "county": "San Diego",
+    "timestamp": "2025-12-16T10:07:00.671Z",
+    "address": "1549 El Prado, San Diego, CA 92101",
+    "riskScore": 30
+  },
+  {
+    "id": "1765878513939-w4sbajvbp",
+    "county": "San Francisco",
+    "timestamp": "2025-12-16T09:48:33.939Z",
+    "riskScore": 20
+  },
+  {
+    "id": "1765878242613-wh72ttwp3",
+    "county": "San Francisco",
+    "timestamp": "2025-12-16T09:44:02.613Z",
+    "riskScore": 20
+  },
+  {
+    "id": "1765876591814-w40kimr1a",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T09:16:31.814Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 40
+  },
+  {
+    "id": "1765876480937-ngytwqp1u",
+    "county": "Los Angeles",
+    "timestamp": "2025-12-16T09:14:40.937Z",
+    "address": "200 N Spring St, Los Angeles, CA 90012",
+    "riskScore": 40
+  },
+  {
+    "id": "1765876357697-x7fpqdi1x",
+    "county": "San Francisco",
+    "timestamp": "2025-12-16T09:12:37.697Z",
+    "address": "1 Dr Carlton B Goodlett Pl, San Francisco, CA 94102",
+    "riskScore": 20
+  },
+  {
+    "id": "1765876054682-cvi7f71th",
+    "county": "San Francisco",
+    "timestamp": "2025-12-16T09:07:34.682Z",
+    "riskScore": 20
+  }
+]

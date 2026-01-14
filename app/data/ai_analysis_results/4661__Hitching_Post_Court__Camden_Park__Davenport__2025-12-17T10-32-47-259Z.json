@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "address": "4661, Hitching Post Court, Camden Park, Davenport, Scott County, Iowa, 52806, United States",
+  "analysis": {
+    "overallScore": 5,
+    "overallLevel": "Excellent",
+    "summary": "This property benefits from outstanding infrastructure, featuring 8 railway lines for superior connectivity and 96 natural water features (81 rivers/streams and 15 lakes/ponds) that enhance recreational and scenic value. There are no mining claims, mineral extraction sites, or oil/gas leases within 5km, minimizing industrial risks. The absence of tribal or BIA trust land restrictions further supports property desirability.",
+    "infrastructureScore": 5,
+    "infrastructureLevel": "Excellent",
+    "infrastructureDescription": "The property is exceptionally well-served by infrastructure, with 8 railway lines providing excellent transportation and logistics advantages. The presence of 81 rivers/streams and 15 lakes/ponds within 5km adds significant recreational and aesthetic appeal, supporting higher property value. There are zero mining claims, mineral materials extraction sites, or oil/gas leases nearby, indicating a low risk of industrial disturbance. No tribal or BIA trust land restrictions are present, ensuring clear property use and ownership.",
+    "recommendations": [
+      "Leverage the strong railway connectivity and abundant water features for residential, recreational, or mixed-use development opportunities",
+      "No immediate concerns regarding industrial or extraction activities; continue to monitor for any future changes in land use",
+      "Consider conducting a standard environmental and flood risk assessment due to the high number of nearby water features",
+      "Perform routine due diligence and property inspection to confirm infrastructure conditions and local zoning regulations"
+    ],
+    "keyFindings": [
+      "8 railway lines within 5km provide excellent transportation access",
+      "81 rivers/streams and 15 lakes/ponds detected within 5km, enhancing recreational and scenic value",
+      "No mining claims, mineral materials extraction sites, or oil/gas leases detected within 5km",
+      "No tribal lands or BIA trust/restricted lands nearby"
+    ]
+  },
+  "metadata": {
+    "generatedAt": "2025-12-17T10:32:47.259Z",
+    "dataSourcesUsed": {
+      "infrastructure": true
+    }
+  }
+}

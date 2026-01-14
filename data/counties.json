@@ -1,0 +1,141 @@
+[
+  {
+    "id": "san-francisco",
+    "name": "San Francisco",
+    "recorderOffice": {
+      "name": "San Francisco County Clerk-Recorder",
+      "address": "Office of the Assessor-Recorder City Hall 1 Dr. Carlton B Goodlett, Room 190 San Francisco , CA 94102",
+      "phone": "628-652-8100",
+      "hours": "Our regular office hours are from 8:00 am to 5:00 PM. Our in-person document recording hours are from 8:00 am to 4:00 pm.",
+      "constraints": [
+        "Recording window closes at 4:00 PM",
+        "No same-day turnaround for recorded documents",
+        "eRecording submissions accepted 24/7 but processed during business hours"
+      ],
+      "website": "https://www.sf.gov/departments/assessor-recorder"
+    },
+    "eRecording": {
+      "supported": true,
+      "vendor": "Simplifile",
+      "confidence": "high"
+    },
+    "recordingDelay": {
+      "averageDays": 3,
+      "description": "Documents typically recorded within 2-4 business days. eRecording may expedite processing."
+    },
+    "onlineAccess": {
+      "available": true,
+      "url": "https://sfrecorder.org",
+      "description": "Online portal for viewing recorded documents launched in 2023. Free public access to recorded documents."
+    },
+    "lastUpdated": "2025-12-16T10:24:08.588Z",
+    "sources": [
+      {
+        "type": "official",
+        "title": "SF County Clerk-Recorder Official Site",
+        "url": "https://sfelections.sfgov.org/county-clerk-recorder"
+      },
+      {
+        "type": "official",
+        "title": "SF Recorder Online Document Access",
+        "url": "https://sfrecorder.org"
+      },
+      {
+        "type": "vendor",
+        "title": "Simplifile eRecording Coverage",
+        "url": "https://www.simplifile.com/e-recording-availability/"
+      }
+    ]
+  },
+  {
+    "id": "los-angeles",
+    "name": "Los Angeles",
+    "recorderOffice": {
+      "name": "Los Angeles County Registrar-Recorder/County Clerk",
+      "address": "12400 E Imperial Hwy, Norwalk, CA 90650",
+      "phone": "(562) 462-2060",
+      "hours": "Monday-Friday, 8:00 AM - 5:00 PM",
+      "constraints": [
+        "High volume may cause processing delays",
+        "Main office in Norwalk, branch offices have limited services",
+        "eRecording recommended for faster processing"
+      ],
+      "website": "https://www.lavote.gov"
+    },
+    "eRecording": {
+      "supported": true,
+      "vendor": "Multiple (Simplifile, CSC)",
+      "confidence": "high"
+    },
+    "recordingDelay": {
+      "averageDays": 5,
+      "description": "Due to high volume, documents typically recorded within 3-7 business days. Peak periods may extend delays."
+    },
+    "onlineAccess": {
+      "available": true,
+      "url": "https://lavote.gov/apps/recordersearch",
+      "description": "Online search available for recorded documents. Some historical records digitized."
+    },
+    "lastUpdated": "2025-12-16T10:00:00Z",
+    "sources": [
+      {
+        "type": "official",
+        "title": "LA County Registrar-Recorder",
+        "url": "https://lavote.gov/home/records/recorder-county-clerk-services"
+      },
+      {
+        "type": "vendor",
+        "title": "Direct Legal eRecording Directory",
+        "url": "https://www.directlegal.com/erecording-directory"
+      }
+    ]
+  },
+  {
+    "id": "san-diego",
+    "name": "San Diego",
+    "recorderOffice": {
+      "name": "San Diego County Clerk's Office",
+      "address": "1600 Pacific Highway, San Diego, CA 92101",
+      "phone": "(619) 237-0502",
+      "hours": "Monday-Friday, 8:00 AM - 5:00 PM",
+      "constraints": [
+        "Processing times vary by document type",
+        "eRecording available for most document types",
+        "Holiday schedules may affect processing"
+      ],
+      "website": "https://sdarcc.gov"
+    },
+    "eRecording": {
+      "supported": true,
+      "vendor": "Simplifile",
+      "confidence": "high"
+    },
+    "recordingDelay": {
+      "averageDays": 4,
+      "description": "Standard processing time is 3-5 business days. eRecording may reduce delays by 1-2 days."
+    },
+    "onlineAccess": {
+      "available": true,
+      "url": "https://arcc-acclaim.sdcounty.ca.gov/",
+      "description": "ACCLAIM system provides online access to recorded documents. Registration required for full access."
+    },
+    "lastUpdated": "2025-12-16T10:00:00Z",
+    "sources": [
+      {
+        "type": "official",
+        "title": "San Diego County Clerk Recorder",
+        "url": "https://www.sdcounty.ca.gov/content/sdc/arcc/recorder.html"
+      },
+      {
+        "type": "vendor",
+        "title": "eRecording Availability",
+        "url": "https://www.simplifile.com/e-recording-availability/"
+      },
+      {
+        "type": "guidance",
+        "title": "Recording Delay Best Practices",
+        "url": "https://www.stewart.com/content/dam/stewart/Microsites/stewart-com/files/gap-coverage.pdf"
+      }
+    ]
+  }
+]
